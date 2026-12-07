@@ -1,0 +1,2 @@
+:HL["/_next/static/chunks/0f3bb3c~2wq89.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"area","param":null,"prefetchHints":0,"slots":{"children":{"name":"osaka","param":null,"prefetchHints":0,"slots":{"children":{"name":"sentei-eda","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"4mP86K0S39-cVpJZet4-7"}
